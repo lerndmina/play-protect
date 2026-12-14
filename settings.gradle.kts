@@ -11,6 +11,7 @@ rootProject.name = "agent"
 
 include("core:protocol", "core:protect", "core:agent", "core:command", "core:adventure", "core:voicechat")
 include("paper")
+include("standalone")
 include("proxy:common", "proxy:velocity", "proxy:bungeecord")
 include("modded:core", "modded:ui", "modded:panel")
 
